@@ -1,5 +1,5 @@
 // Bump VERSION whenever HTML or media is published, including same-name images.
-const VERSION = "2026-12-03-winter-menu-v1";
+const VERSION = "2026-12-05-survey-v1";
 const CACHE_PREFIX = "babyface-koryo-";
 const CACHE_NAME = CACHE_PREFIX + VERSION;
 const scopeURL = new URL(self.registration.scope);
@@ -10,7 +10,7 @@ const MEDIA = [
   "payment.png", "ranking.png", "instagram.mp4", "food.png", "dessert.png",
   "drink.png", "koryo.png", "lunch.png", "close.png",
   "halloween-2026.png", "seasonal-shrimp-2026.jpg",
-  "price-revision-2026-12-01.png", "winter-menu-2026.png"
+  "price-revision-2026-12-01.png", "winter-menu-2026.png", "survey-review.jpg"
 ];
 const ASSETS = new Set([...CORE, ...MEDIA].map(assetURL));
 

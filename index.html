@@ -58,7 +58,8 @@
     .slide[src="halloween-2026.png"],
     .slide[src="seasonal-shrimp-2026.jpg"],
     .slide[src="price-revision-2026-12-01.png"],
-    .slide[src="winter-menu-2026.png"] {
+    .slide[src="winter-menu-2026.png"],
+    .slide[src="survey-review.jpg"] {
       object-fit: contain;
     }
 
@@ -404,7 +405,9 @@ const baseSlides = [
 
   "price-revision-2026-12-01.png",
 
-  "winter-menu-2026.png"
+  "winter-menu-2026.png",
+
+  "survey-review.jpg"
 
 ];
 
@@ -1457,7 +1460,8 @@ slideTimer =
         getSlides().length
       );
     },
-    src === "halloween-2026.png" ? 4000 : SLIDE_TIME
+    src === "survey-review.jpg" ? 6000 :
+      src === "halloween-2026.png" ? 4000 : SLIDE_TIME
   );
 
 }

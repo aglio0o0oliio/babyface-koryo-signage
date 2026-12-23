@@ -57,7 +57,7 @@
 
     .slide[src="halloween-2026.png"],
     .slide[src="seasonal-shrimp-2026.jpg"],
-    .slide[src="price-revision-2026-12-01.png"],
+    .slide[src="candle-night-2026.webp"],
     .slide[src="winter-menu-2026.png"],
     .slide[src="survey-review.jpg"] {
       object-fit: contain;
@@ -388,27 +388,15 @@
        ===================================================== */
 
 const baseSlides = [
-
   "payment.png",
-
-  "ranking.png",
-
-  "instagram.mp4",
-
-  "payment.png",
-
-  "food.png",
-
-  "dessert.png",
-
-  "koryo.png",
-
-  "price-revision-2026-12-01.png",
-
+  "candle-night-2026.webp",
   "winter-menu-2026.png",
-
+  "ranking.png",
+  "instagram.mp4",
+  "food.png",
+  "dessert.png",
+  "koryo.png",
   "survey-review.jpg"
-
 ];
 
 
@@ -424,9 +412,9 @@ function getSlides(now = new Date()) {
     if (src === "winter-menu-2026.png") {
       return timestamp >= Date.parse("2026-12-03T00:00:00+09:00");
     }
-    if (src === "price-revision-2026-12-01.png") {
-      return timestamp >= Date.parse("2026-11-21T00:00:00+09:00") &&
-        timestamp < Date.parse("2027-01-01T00:00:00+09:00");
+    if (src === "candle-night-2026.webp") {
+      return timestamp >= Date.parse("2026-12-24T00:00:00+09:00") &&
+        timestamp < Date.parse("2026-12-26T00:00:00+09:00");
     }
     if (src === "food.png" || src === "dessert.png") {
       return timestamp < Date.parse("2026-12-01T00:00:00+09:00");
@@ -1460,7 +1448,7 @@ slideTimer =
         getSlides().length
       );
     },
-    src === "survey-review.jpg" ? 6000 :
+    (src === "survey-review.jpg" || src === "candle-night-2026.webp") ? 6000 :
       src === "halloween-2026.png" ? 4000 : SLIDE_TIME
   );
 
